@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WeatherPulse – Real-Time Weather & Climate Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">WP</span>
+        <span class="brand-name">WeatherPulse</span>
+      </div>
+      <nav class="nav">
+        <button class="nav-btn" id="unitToggle" aria-label="Toggle temperature unit">°C</button>
+        <button class="nav-btn" id="themeToggle" aria-label="Toggle dark/light mode">🌙</button>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="search-section">
+        <h1 class="title">Discover the Weather</h1>
+        <p class="subtitle">Real-time forecasts for any city worldwide</p>
+        <form class="search-form" id="searchForm">
+          <input type="text" id="cityInput" class="search-input" placeholder="Search city..." aria-label="City name" autocomplete="off" />
+          <button type="submit" class="search-btn" id="searchBtn">Search</button>
+          <button type="button" class="search-btn" id="geoBtn">📍 My Location</button>
+        </form>
+        <div class="recent" id="recent"></div>
+        <div class="error" id="errorBox" role="alert" aria-live="polite"></div>
+      </section>
+
+      <div class="loading" id="loading" hidden>
+        <div class="spinner"></div>
+        <p>Fetching weather data...</p>
+      </div>
+
+      <section class="weather" id="weather" hidden>
+        <div class="hero card">
+          <div class="hero-left">
+            <h2 class="city" id="cityName">—</h2>
+            <p class="country" id="countryName">—</p>
+            <p class="datetime" id="dateTime">—</p>
+            <div class="temp-wrap">
+              <span class="temp" id="temperature">—</span>
+              <span class="unit" id="tempUnit">°C</span>
+            </div>
+            <p class="condition" id="condition">—</p>
+            <div class="minmax">
+              <span>H: <span id="tempMax">—</span></span>
+              <span>L: <span id="tempMin">—</span></span>
+            </div>
+            <p class="feels">Feels like <span id="feelsLike">—</span></p>
+          </div>
+          <div class="hero-right">
+            <img id="weatherIcon" class="weather-icon" src="" alt="Weather icon" />
+          </div>
+        </div>
+
+        <div class="metrics" id="metrics"></div>
+
+        <section class="forecast-section">
+          <h3 class="section-title">5-Day Forecast</h3>
+          <div class="forecast-grid" id="forecastGrid"></div>
+        </section>
+
+        <section class="forecast-section">
+          <h3 class="section-title">Hourly Forecast (24h)</h3>
+          <div class="hourly-grid" id="hourlyGrid"></div>
+        </section>
+
+        <section class="insights card">
+          <h3 class="section-title">Weather Insights</h3>
+          <div class="insights-grid" id="insights"></div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

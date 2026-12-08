@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" fill="none" role="img" aria-label="ShopSphere Logo">
+  <rect width="36" height="36" rx="10" fill="#090D16"/>
+  <path d="M12.5 14.5V12.5C12.5 9.46243 14.9624 7 18 7C21.0376 7 23.5 9.46243 23.5 12.5V14.5" stroke="#3B82F6" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M9.5 13.5H26.5L25.2 26.2C25.04 27.78 23.71 29 22.12 29H13.88C12.29 29 10.96 27.78 10.8 26.2L9.5 13.5Z" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="18" cy="21" r="2.5" fill="#2563EB"/>
+</svg>
